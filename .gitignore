@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+*.db
+py_path.txt
+test_output.txt
+test_*.db
+.vscode/
+.idea/
+verify_refactor.py
